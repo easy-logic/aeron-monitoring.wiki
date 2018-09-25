@@ -51,6 +51,7 @@ Currently AeronStat outputs:
 ```
 
 We should be able to take the world the info above with number of GET HTTP requests. 
+
 **/api/v1/** the root.
 * **/api/v1/cnc**  It gets the full info above in different formats. It has a parameter `format` which has values [ `json`(by default), `plain`(as AeronStat) ]  
     * **/api/v1/cnc/version** gets the current version of the cnc-file 
