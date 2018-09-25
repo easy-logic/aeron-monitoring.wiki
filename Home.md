@@ -2,8 +2,8 @@
 
 Web and REST interfaces for [Aeron Media Driver](https://github.com/real-logic/aeron)
 
-#### [Requirements](../Requirements)
+#### [Requirements](wiki/Requirements)
 
-#### [Design](../Design)
+#### [Design](wiki/Design)
 
-#### [REST API](../REST%20API)
+#### [REST API](wiki/REST%20API)
