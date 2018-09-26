@@ -50,15 +50,22 @@ Currently AeronStat outputs:
 --
 ```
 
-We should be able to take the world the info above with number of GET HTTP requests. 
+**/api/v1/** the API root.
 
-**/api/v1/** the root.
-* **/api/v1/cnc**  It gets the full info above in different formats. It has a parameter `format` which has values [ `json`(by default), `plain`(as AeronStat) ]  
-    * **/api/v1/cnc/version** gets the current version of the cnc-file 
-    * **/api/v1/cnc/counters** gets in JSON `counter id`, `value` and `label` for every counter in CnC file.
-        * **/api/v1/cnc/counters/max** gets the maximum counter id which can be supported given the length of the values buffer.
-        * **/api/v1/cnc/counters/{id}** gets in JSON `counter id`, `value` and `label` for the counter with given id 
-        * **/api/v1/cnc/counters/{id}/label** gets the label for a given counter id.
-        * **/api/v1/cnc/counters/{id}/state** gets the state for a given counter id. Values [`RECORD_UNUSED`, `RECORD_ALLOCATED`, `RECORD_RECLAIMED`]  (format? Int or Enum?)
-        * **/api/v1/cnc/counters/{id}/value** gets the value for a given counter id 
-        * **/api/v1/cnc/counters/{id}/deadline** gets the deadline (in milliseconds) for when a given counter id may be reused.
+**/api/v1/cnc**  full info above in different formats. It has a parameter `format` which has values [ `json`(by default), `plain`(as AeronStat) ]
+  
+**/api/v1/cnc/version** the version of the cnc-file 
+
+**/api/v1/cnc/counters** `counter id`, `value` and `label` for every counter in CnC file.
+
+**/api/v1/cnc/counters/max** the maximum counter id 
+
+**/api/v1/cnc/counters/{id}** `counter id`, `value` and `label` for a counter with the given id 
+
+**/api/v1/cnc/counters/{id}/label** the label for a given counter id.
+
+**/api/v1/cnc/counters/{id}/state** the state for a given counter id. Values [`RECORD_UNUSED`, `RECORD_ALLOCATED`, `RECORD_RECLAIMED`]  (format? Int or Enum?)
+
+**/api/v1/cnc/counters/{id}/value** the value for a given counter id 
+
+**/api/v1/cnc/counters/{id}/deadline** the deadline (in milliseconds) for when a given counter id may be reused.
