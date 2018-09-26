@@ -12,6 +12,10 @@ The application should also have the plug-in system, which would allow extending
 The application should work in LAN only.
 Extending security options is possible in future releases.
 
+# Implementation
+
+Java Technology should be used for the implementation
+
 # Configuration
 
 The following options should be configurable as well as have default values:
