@@ -5,7 +5,7 @@ Create a stand-alone application which works together with [Aeron Media Driver](
 * HTTP REST API
 * Web Interface
 
-The application should also have the plug-in system, which would allow extending its functionality.
+The application should also have the plug-in system, which would allow extending its functionality, like, for example, publishing statistics into external systems.
 
 # Security
 
