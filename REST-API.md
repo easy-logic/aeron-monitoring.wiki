@@ -1,4 +1,4 @@
-AeronStat output учфьзду:
+AeronStat output example:
 ```
 00:32:54 - Aeron Stat (CnC v14), pid 29346
 
