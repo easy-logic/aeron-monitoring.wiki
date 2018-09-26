@@ -62,5 +62,3 @@ We should be able to take the world the info above with number of GET HTTP reque
         * **/api/v1/cnc/counters/{id}/state** gets the state for a given counter id. Values [`RECORD_UNUSED`, `RECORD_ALLOCATED`, `RECORD_RECLAIMED`]  (format? Int or Enum?)
         * **/api/v1/cnc/counters/{id}/value** gets the value for a given counter id 
         * **/api/v1/cnc/counters/{id}/deadline** gets the deadline (in milliseconds) for when a given counter id may be reused.
-
-# Q&A
