@@ -1,4 +1,4 @@
-Currently AeronStat outputs:
+AeronStat output учфьзду:
 ```
 00:32:54 - Aeron Stat (CnC v14), pid 29346
 
